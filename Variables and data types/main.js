@@ -5,4 +5,9 @@ function validateUserAge(userAge) {
   return false;
 }
 
+
+// Garbage code written there ...........
+// Garbage
+// Garbage
+// Hahahahahah
 console.log(validateUserAge("undefined")); // Should output false
