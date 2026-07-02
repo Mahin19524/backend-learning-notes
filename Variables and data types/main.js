@@ -11,3 +11,5 @@ function validateUserAge(userAge) {
 // Garbage
 // Hahahahahah
 console.log(validateUserAge("undefined")); // Should output false
+
+// Something might be modefied. 
